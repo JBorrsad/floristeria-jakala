@@ -1,0 +1,22 @@
+.layout {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background-color: var(--color-background-alt);
+}
+
+.layoutWhite {
+	background-color: var(--color-background);
+}
+
+.container {
+	max-width: var(--container-max-width);
+	margin: 0 auto;
+	padding: 0 var(--spacing-xl);
+	width: 100%;
+	flex: 1;
+}
+
+.main {
+	padding-bottom: var(--spacing-4xl);
+}
