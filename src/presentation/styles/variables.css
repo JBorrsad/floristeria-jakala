@@ -1,0 +1,237 @@
+/**
+ * Design Tokens - Floristería Dulces Pétalos
+ * Basado en el Design System de Figma
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Primary (Rosa/Magenta)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-primary-50: #fef0f5;
+	--color-primary-100: #fce8ef;
+	--color-primary-200: #f4b8cb;
+	--color-primary-300: #e98aa8;
+	--color-primary-400: #d45c85;
+	--color-primary-500: #b83d68;
+	--color-primary-600: #8b2b52;
+	--color-primary-700: #6b2040;
+	--color-primary-800: #4d162e;
+	--color-primary-900: #2f0c1c;
+
+	/* Primary aliases */
+	--color-primary: var(--color-primary-600);
+	--color-primary-dark: var(--color-primary-700);
+	--color-primary-light: var(--color-primary-200);
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Secondary (Rosa claro)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-secondary-50: #fff5f8;
+	--color-secondary-100: #ffe8ef;
+	--color-secondary-200: #ffd1df;
+	--color-secondary-300: #ffadc5;
+	--color-secondary-400: #ff7aa3;
+	--color-secondary-500: #f54d80;
+	--color-secondary-600: #e02d5f;
+	--color-secondary-700: #bc1d4a;
+	--color-secondary-800: #9b1b42;
+	--color-secondary-900: #831c3d;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Accent (Magenta vibrante)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-accent-50: #fef1f7;
+	--color-accent-100: #fee5f0;
+	--color-accent-200: #ffcbe3;
+	--color-accent-300: #ffa1cb;
+	--color-accent-400: #ff66a8;
+	--color-accent-500: #fb3985;
+	--color-accent-600: #eb175c;
+	--color-accent-700: #cc0a43;
+	--color-accent-800: #a80d38;
+	--color-accent-900: #8c1033;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Neutral (Grises)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-neutral-50: #fafafa;
+	--color-neutral-100: #f5f5f5;
+	--color-neutral-200: #e5e5e5;
+	--color-neutral-300: #d4d4d4;
+	--color-neutral-400: #a3a3a3;
+	--color-neutral-500: #737373;
+	--color-neutral-600: #525252;
+	--color-neutral-700: #404040;
+	--color-neutral-800: #262626;
+	--color-neutral-900: #171717;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Error (Rojos)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-error-50: #fef2f2;
+	--color-error-100: #fee2e2;
+	--color-error-200: #fecaca;
+	--color-error-300: #fca5a5;
+	--color-error-400: #f87171;
+	--color-error-500: #ef4444;
+	--color-error-600: #dc2626;
+	--color-error-700: #b91c1c;
+	--color-error-800: #991b1b;
+	--color-error-900: #7f1d1d;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Warning (Naranjas/Amarillos)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-warning-50: #fffbeb;
+	--color-warning-100: #fef3c7;
+	--color-warning-200: #fde68a;
+	--color-warning-300: #fcd34d;
+	--color-warning-400: #fbbf24;
+	--color-warning-500: #f59e0b;
+	--color-warning-600: #d97706;
+	--color-warning-700: #b45309;
+	--color-warning-800: #92400e;
+	--color-warning-900: #78350f;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Success (Verdes)
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-success-50: #ecfdf5;
+	--color-success-100: #d1fae5;
+	--color-success-200: #a7f3d0;
+	--color-success-300: #6ee7b7;
+	--color-success-400: #34d399;
+	--color-success-500: #10b981;
+	--color-success-600: #059669;
+	--color-success-700: #047857;
+	--color-success-800: #065f46;
+	--color-success-900: #064e3b;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   COLORS - Semantic Aliases
+	   ═══════════════════════════════════════════════════════════════ */
+	--color-text-primary: var(--color-neutral-900);
+	--color-text-secondary: var(--color-neutral-500);
+	--color-text-muted: var(--color-neutral-400);
+	--color-background: #ffffff;
+	--color-background-alt: var(--color-neutral-50);
+	--color-border: var(--color-neutral-200);
+
+	/* ═══════════════════════════════════════════════════════════════
+	   TYPOGRAPHY - Font Families
+	   ═══════════════════════════════════════════════════════════════ */
+	--font-family-heading: 'Nunito', sans-serif;
+	--font-family-body: 'DM Sans', sans-serif;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   TYPOGRAPHY - Font Sizes
+	   ═══════════════════════════════════════════════════════════════ */
+	--font-size-xs: 0.75rem;    /* 12px */
+	--font-size-sm: 0.875rem;   /* 14px */
+	--font-size-base: 1rem;     /* 16px */
+	--font-size-lg: 1.125rem;   /* 18px */
+	--font-size-xl: 1.25rem;    /* 20px */
+	--font-size-2xl: 1.5rem;    /* 24px */
+	--font-size-3xl: 1.875rem;  /* 30px */
+	--font-size-4xl: 2.25rem;   /* 36px */
+	--font-size-5xl: 3rem;      /* 48px */
+
+	/* ═══════════════════════════════════════════════════════════════
+	   TYPOGRAPHY - Font Weights
+	   ═══════════════════════════════════════════════════════════════ */
+	--font-weight-regular: 400;
+	--font-weight-medium: 500;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   TYPOGRAPHY - Line Heights
+	   ═══════════════════════════════════════════════════════════════ */
+	--line-height-tight: 1.25;
+	--line-height-normal: 1.5;
+	--line-height-relaxed: 1.75;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   SPACING (basado en escala de 4px)
+	   ═══════════════════════════════════════════════════════════════ */
+	--spacing-0: 0;
+	--spacing-px: 1px;
+	--spacing-0-5: 0.125rem;  /* 2px */
+	--spacing-xs: 0.25rem;    /* 4px */
+	--spacing-sm: 0.5rem;     /* 8px */
+	--spacing-md: 1rem;       /* 16px */
+	--spacing-lg: 1.5rem;     /* 24px */
+	--spacing-xl: 2rem;       /* 32px */
+	--spacing-2xl: 2.5rem;    /* 40px */
+	--spacing-3xl: 3rem;      /* 48px */
+	--spacing-4xl: 4rem;      /* 64px */
+
+	/* ═══════════════════════════════════════════════════════════════
+	   BORDER RADIUS
+	   ═══════════════════════════════════════════════════════════════ */
+	--border-radius-none: 0;
+	--border-radius-sm: 0.25rem;   /* 4px */
+	--border-radius-md: 0.5rem;    /* 8px */
+	--border-radius-lg: 0.75rem;   /* 12px */
+	--border-radius-xl: 1rem;      /* 16px */
+	--border-radius-2xl: 1.5rem;   /* 24px */
+	--border-radius-3xl: 2rem;     /* 32px */
+	--border-radius-full: 9999px;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   BORDER WIDTH (Stroke)
+	   ═══════════════════════════════════════════════════════════════ */
+	--border-width-0: 0;
+	--border-width-1: 1px;
+	--border-width-2: 2px;
+	--border-width-4: 4px;
+	--border-width-8: 8px;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   SHADOWS (Effects)
+	   ═══════════════════════════════════════════════════════════════ */
+	--shadow-none: none;
+	--shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+	--shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+	--shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+	--shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+	--shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+
+	/* ═══════════════════════════════════════════════════════════════
+	   TRANSITIONS
+	   ═══════════════════════════════════════════════════════════════ */
+	--transition-fast: 150ms ease;
+	--transition-normal: 250ms ease;
+	--transition-slow: 350ms ease;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   Z-INDEX
+	   ═══════════════════════════════════════════════════════════════ */
+	--z-index-dropdown: 10;
+	--z-index-sticky: 20;
+	--z-index-fixed: 30;
+	--z-index-modal-backdrop: 40;
+	--z-index-modal: 50;
+	--z-index-popover: 60;
+	--z-index-tooltip: 70;
+
+	/* ═══════════════════════════════════════════════════════════════
+	   LAYOUT
+	   ═══════════════════════════════════════════════════════════════ */
+	--container-max-width: 75rem; /* 1200px */
+	--header-height: 4rem;        /* 64px */
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   BASE BODY STYLES
+   ═══════════════════════════════════════════════════════════════ */
+body {
+	font-family: var(--font-family-body);
+	font-size: var(--font-size-base);
+	font-weight: var(--font-weight-regular);
+	line-height: var(--line-height-normal);
+	color: var(--color-text-primary);
+	background-color: var(--color-background-alt);
+}
